@@ -1,0 +1,20 @@
+There are two main targets:
+
+pwhg_main-thr2
+
+and
+
+pwhg_main-thr1.
+
+The pwhg_main-thr2 has threshold corrections including the top finite
+width effects. By default it implements the full corrections. With the
+parameter ithreshold <i> in the powheg.input it implements a
+perturbative truncation of the threshold corrections up and including
+order i. If i=0 no threshold corrections are included. If i=33 the
+default full formula is implemented.  In the directories reweight-thr2
+and reweight-thr2-NLO are example runs where the various ithreshold
+options are obtained by reweighting (it is safe to do so).
+
+The pwhg_main-thr1 setup computes threshold corrections neglecting top finite
+width effects. Details about these results will be given in the paper, but a the
+moment using this generator is not recommended.
